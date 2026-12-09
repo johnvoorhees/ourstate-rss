@@ -5,8 +5,15 @@
     <link>https://www.ourstate.com/</link>
     <description>Unofficial metadata-only feed for personal reading. All articles belong to Our State.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:40:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:22:51 +0000</lastBuildDate>
     <atom:link href="https://johnvoorhees.github.io/ourstate-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Home for the Holidays: Christmas on the Rails in Moore County</title>
+      <link>https://www.ourstate.com/home-for-the-holidays-christmas-on-the-rails-in-moore-county/</link>
+      <guid isPermaLink="false">ourstate-post-219226</guid>
+      <pubDate>Wed, 09 Dec 2026 19:22:49 +0000</pubDate>
+      <description>&lt;p&gt;In downtown Aberdeen, an old-fashioned train ride is just the beginning of a holiday adventure filled with small-town charm.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/home-for-the-holidays-christmas-on-the-rails-in-moore-county/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>19 Holiday Cookie Recipes</title>
       <link>https://www.ourstate.com/19-holiday-cookie-recipes/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="false">ourstate-post-218982</guid>
       <pubDate>Sun, 22 Nov 2026 17:00:32 +0000</pubDate>
       <description>&lt;p&gt;At this Durham sandwich shop, decades of fine-dining experience meet the familiar comforts of great food and good company.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/lrb-provisions/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Three Days in Durham</title>
-      <link>https://www.ourstate.com/three-days-in-durham-north-carolina/</link>
-      <guid isPermaLink="false">ourstate-post-120106</guid>
-      <pubDate>Thu, 19 Nov 2026 07:00:27 +0000</pubDate>
-      <description>&lt;p&gt;Spend a weekend soaking up history and charm in this vibrant Southern city.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/three-days-in-durham-north-carolina/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
