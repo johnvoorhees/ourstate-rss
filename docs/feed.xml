@@ -5,8 +5,15 @@
     <link>https://www.ourstate.com/</link>
     <description>Unofficial metadata-only feed for personal reading. All articles belong to Our State.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:17:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:17:08 +0000</lastBuildDate>
     <atom:link href="https://johnvoorhees.github.io/ourstate-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wineries, Wildflowers, &amp; Waterfalls at the First Peak of the Blue Ridge</title>
+      <link>https://www.ourstate.com/wineries-wildflowers-waterfalls-at-the-first-peak-of-the-blue-ridge/</link>
+      <guid isPermaLink="false">ourstate-post-141237</guid>
+      <pubDate>Mon, 28 Dec 2026 06:02:12 +0000</pubDate>
+      <description>&lt;p&gt;Take a trip to three historic mountain towns, where you’ll marvel at rushing water and nature’s beauty, then settle in and sip a glass of wine.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/wineries-wildflowers-waterfalls-at-the-first-peak-of-the-blue-ridge/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>A Local’s Weekend Guide to Greensboro</title>
       <link>https://www.ourstate.com/a-locals-weekend-guide-to-greensboro/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="false">ourstate-post-219496</guid>
       <pubDate>Tue, 15 Dec 2026 19:00:17 +0000</pubDate>
       <description>&lt;p&gt;Old-time tunes and textile traditions intertwine into a hospitable stay at the former Spencer’s Mill. Today, the revitalized space welcomes guests as The Balladeer Hotel, a fitting tribute to the town that’s always had a song in its heart.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/textile-towns-the-balladeer-hotel/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>North Carolina, Naturally: Otters</title>
-      <link>https://www.ourstate.com/north-carolina-naturally-otters/</link>
-      <guid isPermaLink="false">ourstate-post-219528</guid>
-      <pubDate>Tue, 15 Dec 2026 19:00:16 +0000</pubDate>
-      <description>&lt;p&gt;Once vanished from western North Carolina’s mountain streams, river otters have now reclaimed their native waterways across all 100 counties. Join Dr. Eleanor Spicer Rice as she traces the conservation of these playful, long-bodied swimmers, whose presence remains a gift — especially for those lucky enough to catch a glimpse of them.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/north-carolina-naturally-otters/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
