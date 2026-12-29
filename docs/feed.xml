@@ -5,7 +5,7 @@
     <link>https://www.ourstate.com/</link>
     <description>Unofficial metadata-only feed for personal reading. All articles belong to Our State.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:57:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:00:21 +0000</lastBuildDate>
     <atom:link href="https://johnvoorhees.github.io/ourstate-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Life Rings</title>
@@ -64,13 +64,6 @@
       <description>&lt;p&gt;A resident writer shares her top ways to experience the Gate City.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/a-locals-weekend-guide-to-greensboro/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Our State’s 5 Most Popular Videos of 2026</title>
-      <link>https://www.ourstate.com/our-states-5-most-popular-videos-of-2026/</link>
-      <guid isPermaLink="false">ourstate-post-219580</guid>
-      <pubDate>Fri, 18 Dec 2026 15:44:58 +0000</pubDate>
-      <description>&lt;p&gt;Ever wondered how Our State magazine is created or where to explore in Gaston County? Find out and see even more in the videos that topped viewers’ watch lists this year.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/our-states-5-most-popular-videos-of-2026/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Our State’s 13 Most Popular Recipes of 2026</title>
       <link>https://www.ourstate.com/our-states-13-most-popular-recipes-of-2026/</link>
       <guid isPermaLink="false">ourstate-post-219570</guid>
@@ -83,6 +76,13 @@
       <guid isPermaLink="false">ourstate-post-219561</guid>
       <pubDate>Fri, 18 Dec 2026 15:38:35 +0000</pubDate>
       <description>&lt;p&gt;From mountain-town getaways to iconic state symbols, here’s a look back at the stories readers loved this year.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/our-states-5-most-popular-stories-of-2026/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Our State’s 5 Most Popular Videos of 2026</title>
+      <link>https://www.ourstate.com/our-states-5-most-popular-videos-of-2026/</link>
+      <guid isPermaLink="false">ourstate-post-219580</guid>
+      <pubDate>Fri, 18 Dec 2026 15:30:58 +0000</pubDate>
+      <description>&lt;p&gt;Ever wondered how Our State magazine is created or where to explore in Gaston County? Find out and see even more in the videos that topped viewers’ watch lists this year.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/our-states-5-most-popular-videos-of-2026/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Holiday Cheer in Gaston County</title>
