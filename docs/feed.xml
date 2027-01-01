@@ -5,8 +5,15 @@
     <link>https://www.ourstate.com/</link>
     <description>Unofficial metadata-only feed for personal reading. All articles belong to Our State.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:16:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:05:54 +0000</lastBuildDate>
     <atom:link href="https://johnvoorhees.github.io/ourstate-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>7 Can’t-Miss Experiences in Oconee, South Carolina</title>
+      <link>https://www.ourstate.com/7-cant-miss-experiences-in-oconee-south-carolina/</link>
+      <guid isPermaLink="false">ourstate-post-207143</guid>
+      <pubDate>Fri, 01 Jan 2027 13:15:39 +0000</pubDate>
+      <description>&lt;p&gt;An hour south of Cashiers and Highlands, mountain trails, water recreation, and charming towns attract outdoor enthusiasts for a weekend of adventure in southern Appalachia.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/7-cant-miss-experiences-in-oconee-south-carolina/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Life Rings</title>
       <link>https://www.ourstate.com/life-rings/</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="false">ourstate-post-219271</guid>
       <pubDate>Tue, 15 Dec 2026 21:38:10 +0000</pubDate>
       <description>&lt;p&gt;From mill workers to schoolchildren, generations of North Carolinians have punctuated their days with a beloved snack known by an equally iconic nickname.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/a-square-meal/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A New Verse for an Old Mill</title>
-      <link>https://www.ourstate.com/a-new-verse-for-an-old-mill/</link>
-      <guid isPermaLink="false">ourstate-post-219371</guid>
-      <pubDate>Tue, 15 Dec 2026 21:38:00 +0000</pubDate>
-      <description>&lt;p&gt;In downtown Mount Airy, the former Spencer’s Mill finds a new rhythm as a boutique hotel, where the town’s musical traditions and memories of mill workers still echo.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ourstate.com/a-new-verse-for-an-old-mill/"&gt;Read the original at Our State&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
